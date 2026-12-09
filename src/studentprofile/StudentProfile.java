@@ -15,5 +15,8 @@ public class StudentProfile {
         System.out.println("Programme: Bachelor of Computer Science (Cloud Computing Security)");
         System.out.println("Semester: Semester 1");
         System.out.println("Favourite Language: Java");
+
+        // Call the new feature from the GradeMessage class
+        GradeMessage.displayMessage();
     }
 }
